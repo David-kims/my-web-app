@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob: https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.2.3/ https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/ https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.0-dev.20260914-8d85527a0/ https://cdn.jsdelivr.net/npm/docx@9.16.2/; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; media-src data: blob: mediastream:; connect-src https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.2.3/ https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/ https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.0-dev.20260914-8d85527a0/ https://cdn.jsdelivr.net/npm/docx@9.16.2/ https://storage.googleapis.com/mediapipe-models/ https://huggingface.co/onnx-community/ https://huggingface.co/Xenova/ https://*.cdn.hf.co https://cas-bridge.xethub.hf.co https://cdn-lfs.huggingface.co https://cdn-lfs-us-1.hf.co; worker-src blob:; base-uri 'none'; form-action 'none'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Nike FY27 2Q 실적보고 | TKG 경영기획·신발 OEM 관점</title>
+  <style>
+    :root {
+      --navy: #10283f;
+      --navy-2: #1d4059;
+      --ink: #182a38;
+      --muted: #526474;
+      --line: #d8e1e7;
+      --paper: #ffffff;
+      --wash: #f3f7f8;
+      --mint: #bcebe0;
+      --teal: #087f79;
+      --teal-dark: #08645f;
+      --blue-pale: #e8f0f5;
+      --amber: #8d5b05;
+      --amber-pale: #fff3d9;
+      --red: #9c3737;
+      --red-pale: #fcebea;
+      --green-pale: #e6f5ef;
+      --shadow: 0 10px 30px rgba(16, 40, 63, .07);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #edf2f4;
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR",
+        "Malgun Gothic", Arial, sans-serif;
+      line-height: 1.62;
+      font-size: 15px;
+    }
+    a { color: var(--teal-dark); text-underline-offset: 3px; }
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 3px solid #e0a22e;
+      outline-offset: 3px;
+    }
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px; z-index: 10;
+      padding: 10px 14px; background: #fff; color: var(--navy);
+    }
+    .skip-link:focus { left: 8px; }
+    .shell { width: min(1180px, calc(100% - 36px)); margin: 26px auto 52px; }
+    .masthead {
+      background: var(--navy); color: white; border-radius: 20px 20px 0 0;
+      padding: 36px clamp(22px, 5vw, 58px) 30px;
+      position: relative; overflow: hidden;
+    }
+    .masthead::after {
+      content: ""; position: absolute; width: 280px; height: 280px;
+      border: 1px solid rgba(188,235,224,.22); border-radius: 50%;
+      right: -84px; top: -155px; box-shadow: 0 0 0 28px rgba(188,235,224,.045),
+        0 0 0 58px rgba(188,235,224,.035);
+    }
+    .eyebrow {
+      color: var(--mint); text-transform: uppercase; letter-spacing: .12em;
+      font-size: .76rem; font-weight: 800; margin: 0 0 8px;
+    }
+    h1 { margin: 0; font-size: clamp(2rem, 4.5vw, 3.4rem); line-height: 1.14; letter-spacing: -.035em; }
+    .subtitle { margin: 12px 0 20px; color: #e1ebf0; font-size: 1.05rem; }
+    .report-meta { display: flex; flex-wrap: wrap; gap: 8px 22px; color: #d8e4eb; font-size: .9rem; }
+    .report-meta span { white-space: normal; }
+    .report-meta strong { color: white; }
+    .masthead-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .action {
+      border: 1px solid rgba(255,255,255,.45); border-radius: 8px; padding: 8px 13px;
+      background: transparent; color: white; font: inherit; font-size: .9rem;
+      cursor: pointer; text-decoration: none;
+    }
+    .action:hover { background: rgba(255,255,255,.12); }
+    .report-body { background: var(--paper); box-shadow: var(--shadow); }
+    .legend {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 9px 15px;
+      padding: 16px clamp(20px, 4vw, 42px); border-bottom: 1px solid var(--line);
+      background: #fbfdfd;
+    }
+    .legend-label { font-weight: 800; color: var(--navy); margin-right: 2px; }
+    .tag {
+      display: inline-flex; align-items: center; border-radius: 999px; padding: 3px 9px;
+      font-size: .73rem; line-height: 1.45; font-weight: 800; vertical-align: middle;
+      white-space: nowrap;
+    }
+    .tag.fact { background: var(--blue-pale); color: #254f6b; }
+    .tag.mgmt { background: var(--green-pale); color: #145c48; }
+    .tag.view { background: var(--amber-pale); color: #754b00; }
+    .tag.caveat { background: var(--red-pale); color: #842b2b; }
+    .layout { display: grid; grid-template-columns: 224px minmax(0, 1fr); }
+    .toc {
+      padding: 25px 18px 30px 24px; border-right: 1px solid var(--line);
+      background: #fbfcfd; align-self: stretch;
+    }
+    .toc h2 { font-size: .86rem; color: var(--navy); margin: 0 0 12px; letter-spacing: .04em; }
+    .toc ol { margin: 0; padding-left: 20px; color: var(--muted); }
+    .toc li { padding: 4px 0; font-size: .84rem; line-height: 1.4; }
+    .toc a { text-decoration: none; color: inherit; }
+    .toc a:hover { color: var(--teal-dark); text-decoration: underline; }
+    main { min-width: 0; padding: 30px clamp(18px, 4vw, 46px) 50px; }
+    section { scroll-margin-top: 20px; }
+    .section { padding: 0 0 34px; margin: 0 0 34px; border-bottom: 1px solid var(--line); }
+    .section:last-child { border-bottom: 0; margin-bottom: 0; }
+    h2.section-title {
+      display: flex; align-items: baseline; gap: 10px; color: var(--navy);
+      font-size: clamp(1.35rem, 2.4vw, 1.8rem); line-height: 1.25; margin: 0 0 18px;
+      letter-spacing: -.02em;
+    }
+    .section-number { color: var(--teal); font-size: .9rem; font-weight: 900; letter-spacing: .07em; }
+    h3 { color: var(--navy-2); font-size: 1.06rem; margin: 22px 0 10px; }
+    p { margin: 9px 0; }
+    .lead { font-size: 1.04rem; color: #304555; }
+    .subtle { color: var(--muted); font-size: .9rem; }
+    .summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 17px 0 20px; }
+    .judgment {
+      border: 1px solid var(--line); border-top: 4px solid var(--teal);
+      border-radius: 12px; padding: 16px; background: #fff; min-height: 178px;
+    }
+    .judgment:nth-child(2) { border-top-color: #5b8797; }
+    .judgment:nth-child(3) { border-top-color: #c58c26; }
+    .judgment .num {
+      display: inline-flex; width: 28px; height: 28px; align-items: center;
+      justify-content: center; background: var(--navy); color: white; border-radius: 50%;
+      font-size: .82rem; font-weight: 800; margin-bottom: 9px;
+    }
+    .judgment p { margin: 0; font-size: .94rem; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px; margin: 18px 0; }
+    .kpi {
+      border: 1px solid var(--line); border-radius: 12px; padding: 15px;
+      background: linear-gradient(150deg, #fff 35%, #f3f9f8);
+    }
+    .kpi .label { color: var(--muted); font-size: .82rem; font-weight: 700; }
+    .kpi .value { display: block; margin: 6px 0 2px; color: var(--navy); font-size: 1.6rem; line-height: 1.15; font-weight: 850; letter-spacing: -.03em; }
+    .kpi .change { color: var(--red); font-weight: 800; font-size: .88rem; }
+    .callout {
+      padding: 14px 16px; border-left: 4px solid var(--teal); background: #eff8f6;
+      border-radius: 0 10px 10px 0; margin: 15px 0;
+    }
+    .callout.warning { border-left-color: #ba7a12; background: #fff8e9; }
+    .callout p:first-child { margin-top: 0; }
+    .callout p:last-child { margin-bottom: 0; }
+    .table-wrap { overflow-x: auto; margin: 12px 0 18px; border: 1px solid var(--line); border-radius: 10px; }
+    table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: .9rem; }
+    caption { text-align: left; font-weight: 800; color: var(--navy); padding: 11px 13px; background: #f5f8fa; }
+    th, td { padding: 9px 12px; border-bottom: 1px solid #e5ebef; text-align: right; vertical-align: top; }
+    thead th { background: var(--navy); color: white; font-weight: 750; white-space: nowrap; }
+    thead th:first-child, tbody th { text-align: left; }
+    tbody th { color: var(--navy-2); font-weight: 700; background: #fbfcfd; }
+    tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:nth-child(even) td { background: #fbfcfd; }
+    td.text, th.text { text-align: left; }
+    .negative { color: var(--red); font-weight: 700; }
+    .positive { color: var(--teal-dark); font-weight: 800; }
+    .chart-card { border: 1px solid var(--line); border-radius: 13px; padding: 16px; margin: 15px 0; background: white; }
+    .chart-card h3 { margin: 0 0 8px; }
+    .chart-card p { margin: 5px 0 12px; }
+    .chart-scroll { overflow-x: auto; }
+    svg.chart { display: block; width: 100%; min-width: 560px; height: auto; }
+    .chart text { font-family: inherit; fill: var(--ink); font-size: 12px; }
+    .chart .axis { stroke: #aebdc7; stroke-width: 1; }
+    .chart .grid { stroke: #e6ecef; stroke-width: 1; }
+    .chart .bar-old { fill: #8b9eab; }
+    .chart .bar-new { fill: var(--teal); }
+    .chart .bar-neg { fill: #c76d6d; }
+    .chart .bar-neg-alt { fill: #e4b4b1; }
+    .chart .label { font-weight: 750; }
+    .legend-inline { display: flex; gap: 16px; flex-wrap: wrap; font-size: .82rem; color: var(--muted); }
+    .key { display: inline-flex; align-items: center; gap: 6px; }
+    .swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .panel { border: 1px solid var(--line); border-radius: 12px; padding: 15px; }
+    .panel h3 { margin: 0 0 8px; }
+    .bullets { margin: 8px 0; padding-left: 20px; }
+    .bullets li { margin: 6px 0; }
+    .signal-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .signal { border-radius: 10px; padding: 13px 14px; }
+    .signal.risk { background: var(--red-pale); }
+    .signal.opportunity { background: var(--green-pale); }
+    .signal strong { display: block; margin-bottom: 4px; color: var(--navy); }
+    .highlight { background: #eef8f6; border-radius: 7px; padding: 1px 5px; }
+    .footnote { color: var(--muted); font-size: .84rem; }
+    .source-list { padding-left: 22px; }
+    .source-list li { margin: 9px 0; overflow-wrap: anywhere; }
+    .closing {
+      background: var(--navy); color: white; padding: 20px clamp(20px, 4vw, 42px);
+      border-radius: 0 0 20px 20px; font-size: .88rem;
+    }
+    .closing strong { color: var(--mint); }
+    .print-only { display: none; }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; }
+      .toc { border-right: 0; border-bottom: 1px solid var(--line); padding: 17px 22px; }
+      .toc ol { columns: 2; column-gap: 28px; }
+      .toc li { break-inside: avoid; }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 620px) {
+      body { font-size: 14px; }
+      .shell { width: 100%; margin: 0; }
+      .masthead { border-radius: 0; padding: 28px 20px 24px; }
+      .report-body { box-shadow: none; }
+      .closing { border-radius: 0; }
+      .toc ol { columns: 1; }
+      main { padding: 24px 17px 38px; }
+      .summary-grid, .two-col, .signal-list { grid-template-columns: 1fr; }
+      .judgment { min-height: 0; }
+      .kpi-grid { gap: 8px; }
+      .kpi { padding: 12px; }
+      .kpi .value { font-size: 1.35rem; }
+      .report-meta { display: grid; gap: 5px; }
+      .legend { padding: 13px 17px; }
+      h2.section-title { align-items: flex-start; }
+    }
+    @media print {
+      @page { size: A4; margin: 13mm 12mm; }
+      body { background: white; color: #111; font-size: 10pt; }
+      .shell { width: 100%; margin: 0; }
+      .masthead, .closing { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .masthead { border-radius: 0; padding: 20px 24px; }
+      .report-body { box-shadow: none; }
+      .layout { display: block; }
+      .toc, .masthead-actions { display: none; }
+      main { padding: 20px 24px; }
+      .section { break-inside: avoid; }
+      .chart-card, .panel, .judgment, .kpi { break-inside: avoid; }
+      .table-wrap { overflow: visible; }
+      table { min-width: 0; font-size: 8.5pt; }
+      th, td { padding: 5px 7px; }
+      .chart-scroll { overflow: visible; }
+      svg.chart { min-width: 0; }
+      a { color: #111; text-decoration: none; }
+      .print-only { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+  <div class="shell" data-mid="m1">
+    <header class="masthead" data-mid="m2">
+      <p class="eyebrow" data-mid="m3">TKG 경영기획 · 신발 OEM 관점</p>
+      <h1 data-mid="m4">나이키 분기(FY27 2Q)<br>실적보고</h1>
+      <p class="subtitle" data-mid="m5">성장 둔화와 수익성 압박, 공급망 전환의 시사점</p>
+      <div class="report-meta" aria-label="보고서 기준 정보" data-mid="m6">
+        <span><strong>작성일</strong> 2026.12.18</span>
+        <span><strong>대상 기간</strong> 2026.09.01–2026.11.30</span>
+        <span><strong>발표일</strong> 2026.12.17</span>
+        <span><strong>단위</strong> USD million (주당 금액 제외)</span>
+      </div>
+      <div class="masthead-actions" data-mid="m7">
+        <button class="action" type="button" onclick="window.print()">인쇄 / PDF 저장</button>
+        <a class="action" href="#sources">출처 보기</a>
+      </div>
+    </header>
+
+    <div class="report-body" data-mid="m8">
+      <div class="legend" aria-label="정보 유형 구분" data-mid="m9">
+        <span class="legend-label">정보 구분</span>
+        <span class="tag fact">공시 사실</span>
+        <span class="tag mgmt">경영진 설명</span>
+        <span class="tag view">당사 판단</span>
+        <span class="tag caveat">유의·불확실</span>
+      </div>
+
+      <div class="layout" data-mid="m10">
+        <nav class="toc" aria-label="보고서 목차" data-mid="m11">
+          <h2 data-mid="m12">보고서 목차</h2>
+          <ol data-mid="m13">
+            <li data-mid="m14"><a href="#summary">핵심 요약</a></li>
+            <li data-mid="m15"><a href="#income">주요 손익 현황</a></li>
+            <li data-mid="m16"><a href="#brand">브랜드·제품·채널</a></li>
+            <li data-mid="m17"><a href="#regions">지역별 실적</a></li>
+            <li data-mid="m18"><a href="#profitability">수익성·비용</a></li>
+            <li data-mid="m19"><a href="#balance">재고·현금·자본</a></li>
+            <li data-mid="m20"><a href="#management">경영진 발언</a></li>
+            <li data-mid="m21"><a href="#guidance">FY27 전망</a></li>
+            <li data-mid="m22"><a href="#oem">OEM 관점 시사점</a></li>
+            <li data-mid="m23"><a href="#risks">Risk·Opportunity</a></li>
+            <li data-mid="m24"><a href="#six-months">6개월 누계</a></li>
+            <li data-mid="m25"><a href="#validation">수치 검증 메모</a></li>
+            <li data-mid="m26"><a href="#sources">출처</a></li>
+          </ol>
+        </nav>
+
+        <main id="main-content" data-mid="m27">
+          <section class="section" id="summary" aria-labelledby="summary-title" data-mid="m28">
+            <h2 class="section-title" id="summary-title" data-mid="m29"><span class="section-number">01</span>핵심 요약</h2>
+            <div class="kpi-grid" aria-label="FY27 2분기 핵심 KPI" data-mid="m30">
+              <div class="kpi" data-mid="m31"><span class="label">매출</span><strong class="value">$11,023M</strong><span class="change">YoY -11%</span></div>
+              <div class="kpi" data-mid="m32"><span class="label">영업이익</span><strong class="value">$820M</strong><span class="change">YoY -18%</span></div>
+              <div class="kpi" data-mid="m33"><span class="label">순이익</span><strong class="value">$543M</strong><span class="change">YoY -31%</span></div>
+              <div class="kpi" data-mid="m34"><span class="label">희석 EPS</span><strong class="value">$0.37</strong><span class="change">전년 $0.53</span></div>
+            </div>
+
+            <div class="summary-grid" data-mid="m35">
+              <article class="judgment" data-mid="m36">
+                <span class="num" aria-hidden="true">1</span>
+                <p data-mid="m37"><span class="tag fact">공시 사실</span><br>매출 $11,023M(-11%), 영업이익 $820M(-18%), 순이익 $543M(-31%), 희석 EPS $0.37. <strong>매출 감소보다 이익 감소가 깊다.</strong></p>
+              </article>
+              <article class="judgment" data-mid="m38">
+                <span class="num" aria-hidden="true">2</span>
+                <p data-mid="m39"><span class="tag fact">공시 사실</span><br>Gross Margin 40.8%(+20bp)는 개선됐지만 SG&amp;A 매출 비중은 33.4%(+90bp), 영업이익률은 7.4%(-70bp)로 하락했다. 할인·고정비 레버리지 및 세율 상승 부담이 나타났다.</p>
+              </article>
+              <article class="judgment" data-mid="m40">
+                <span class="num" aria-hidden="true">3</span>
+                <p data-mid="m41"><span class="tag view">당사 판단</span><br>Nike의 단기 우선순위는 성장보다 할인 축소, full-price 판매와 마켓플레이스 건강 회복이다. 신발 OEM의 단기 오더 확대 신호는 제한적이며, 개별 공급업체 물량은 공개되지 않았다.</p>
+              </article>
+            </div>
+
+            <div class="callout" data-mid="m42">
+              <p data-mid="m43"><span class="tag fact">공시 사실</span> NIKE Brand -11%; Footwear -12%, NIKE Digital -13%, NIKE-owned stores -4%, Wholesale -12%. Performance Sports는 환율중립 보합이나 Sportswear -16%, Jordan -13%였다. 중국 매출은 보고 기준 -29%, 환율중립 -32%로 지역 중 가장 부진했고, APLA는 -3%로 감소폭이 가장 작았다.</p>
+              <p data-mid="m44"><span class="tag mgmt">경영진 설명</span> FY27 전망을 유지했다. 공급 감축은 FY27 잔여기간과 FY28 초 reported revenues에 부담이 될 것으로 예상한다.</p>
+              <p data-mid="m45"><span class="tag view">당사 판단</span> 지역·제품별 주문 변동성과 비용 생산성 요구에 대비하되, Nike 전체 실적을 특정 OEM 업체의 물량이나 가동률로 등치해서는 안 된다.</p>
+            </div>
+          </section>
+
+          <section class="section" id="income" aria-labelledby="income-title" data-mid="m46">
+            <h2 class="section-title" id="income-title" data-mid="m47"><span class="section-number">02</span>주요 손익 현황</h2>
+            <p class="subtle" data-mid="m48"><span class="tag fact">공시 사실</span> FY27 2Q와 FY26 2Q 비교. USD million, 주당 금액 제외.</p>
+
+            <div class="chart-card" data-mid="m49">
+              <h3 data-mid="m50">분기 핵심 손익 비교</h3>
+              <p class="subtle" data-mid="m51">각 항목 안에서 FY26 Q2와 FY27 Q2 금액을 비교합니다. 항목별 단위는 USD million입니다.</p>
+              <div class="legend-inline" aria-hidden="true" data-mid="m52">
+                <span class="key"><span class="swatch" style="background:#8b9eab"></span>FY26 Q2</span>
+                <span class="key"><span class="swatch" style="background:#087f79"></span>FY27 Q2</span>
+              </div>
+              <div class="chart-scroll" data-mid="m53">
+                <svg class="chart" viewBox="0 0 760 250" role="img" aria-labelledby="income-chart-title income-chart-desc" data-mid="m54">
+                  <title id="income-chart-title">FY27 2분기와 FY26 2분기 매출, 영업이익, 순이익 비교</title>
+                  <desc id="income-chart-desc">매출은 12,427에서 11,023으로 11% 감소, 영업이익은 1,006에서 820으로 18% 감소, 순이익은 792에서 543으로 31% 감소했다. 각 항목은 같은 항목의 전년 금액을 100% 기준으로 그렸다.</desc>
+                  <text x="10" y="53" class="label">매출</text>
+                  <text x="10" y="75">FY26 Q2</text><rect class="bar-old" x="112" y="61" width="430" height="18" rx="4"></rect><text x="552" y="75">12,427</text>
+                  <text x="10" y="101">FY27 Q2</text><rect class="bar-new" x="112" y="87" width="381" height="18" rx="4"></rect><text x="503" y="101">11,023 · -11%</text>
+                  <line class="grid" x1="0" y1="119" x2="750" y2="119"></line>
+                  <text x="10" y="147" class="label">영업이익</text>
+                  <text x="10" y="169">FY26 Q2</text><rect class="bar-old" x="112" y="155" width="430" height="18" rx="4"></rect><text x="552" y="169">1,006</text>
+                  <text x="10" y="195">FY27 Q2</text><rect class="bar-new" x="112" y="181" width="351" height="18" rx="4"></rect><text x="473" y="195">820 · -18%</text>
+                  <line class="grid" x1="0" y1="213" x2="750" y2="213"></line>
+                  <text x="10" y="239" class="label">순이익</text>
+                  <text x="112" y="239">전년 792 → 당기 543 · -31%</text>
+                  <rect class="bar-old" x="430" y="223" width="112" height="13" rx="3"></rect>
+                  <rect class="bar-new" x="552" y="223" width="77" height="13" rx="3"></rect>
+                </svg>
+              </div>
+              <p class="footnote" data-mid="m55">매출·영업이익·순이익은 규모가 다르므로 그래프 막대 길이는 각 지표의 전년 동기 대비 비율을 표시합니다. 순이익 막대는 하단 요약으로 제시했습니다.</p>
+            </div>
+
+            <div class="table-wrap" data-mid="m56">
+              <table data-mid="m57">
+                <caption>분기 손익 요약</caption>
+                <thead><tr><th scope="col">항목</th><th scope="col">FY27 Q2</th><th scope="col">FY26 Q2</th><th scope="col">YoY</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Revenue</th><td>11,023</td><td>12,427</td><td class="negative">-11%</td></tr>
+                  <tr><th scope="row">Cost of sales</th><td>6,524</td><td>7,382</td><td>-12%</td></tr>
+                  <tr><th scope="row">Gross profit</th><td>4,499</td><td>5,045</td><td>-11%</td></tr>
+                  <tr><th scope="row">Gross margin</th><td>40.8%</td><td>40.6%</td><td class="positive">+20bp</td></tr>
+                  <tr><th scope="row">Demand creation expense</th><td>1,150</td><td>1,273</td><td>-10%</td></tr>
+                  <tr><th scope="row">Operating overhead</th><td>2,529</td><td>2,766</td><td>-9%</td></tr>
+                  <tr><th scope="row">Total SG&amp;A</th><td>3,679</td><td>4,039</td><td>-9%</td></tr>
+                  <tr><th scope="row">SG&amp;A / revenue</th><td>33.4%</td><td>32.5%</td><td class="negative">+90bp</td></tr>
+                  <tr><th scope="row">Operating income</th><td>820</td><td>1,006</td><td class="negative">-18%</td></tr>
+                  <tr><th scope="row">Operating margin</th><td>7.4%</td><td>8.1%</td><td class="negative">-70bp</td></tr>
+                  <tr><th scope="row">Income before tax</th><td>793</td><td>999</td><td>-21%</td></tr>
+                  <tr><th scope="row">Income tax expense</th><td>250</td><td>207</td><td class="negative">+21%</td></tr>
+                  <tr><th scope="row">Effective tax rate</th><td>31.5%</td><td>20.7%</td><td class="negative">+1,080bp</td></tr>
+                  <tr><th scope="row">Net income</th><td>543</td><td>792</td><td class="negative">-31%</td></tr>
+                  <tr><th scope="row">Diluted EPS</th><td>$0.37</td><td>$0.53</td><td>—</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout warning" data-mid="m58">
+              <p data-mid="m59"><span class="tag mgmt">경영진 설명</span> Earnings Release는 Gross Margin 개선 요인으로 북미의 낮은 관세 부담을 포함한 낮은 제품원가, 공급망 이니셔티브, 환율 순풍을 들었고 높은 할인은 일부 상쇄 요인으로 언급했다. 준비 발언 transcript는 개선 요인을 tariffs·FX 순풍·공급망 절감으로 표현한다.</p>
+              <p data-mid="m60"><span class="tag caveat">유의·불확실</span> 관세 요인에 대한 원문 간 표현 차이가 있으므로 단일 원인으로 단정하지 않는다. 세율 상승의 주원인은 중국 이연법인세자산 평가충당금 인식, 이익 구성 변화, 주식보상 관련 세제 혜택 감소다.</p>
+            </div>
+          </section>
+
+          <section class="section" id="brand" aria-labelledby="brand-title" data-mid="m61">
+            <h2 class="section-title" id="brand-title" data-mid="m62"><span class="section-number">03</span>브랜드·제품·채널</h2>
+            <p data-mid="m63"><span class="tag fact">공시 사실</span> NIKE, Inc. 매출은 11,023. NIKE Brand 10,819(-11% 보고 및 환율중립), Converse 218(-27% 보고, -28% 환율중립), Corporate -14였다.</p>
+            <div class="table-wrap" data-mid="m64">
+              <table data-mid="m65">
+                <caption>NIKE Brand 매출: 채널·제품 구성</caption>
+                <thead><tr><th scope="col">구분</th><th scope="col">FY27 Q2</th><th scope="col">FY26 Q2</th><th scope="col">보고 기준 YoY</th><th scope="col">환율중립 YoY</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Wholesale</th><td>6,592</td><td>7,499</td><td>-12%</td><td>-12%</td></tr>
+                  <tr><th scope="row">NIKE Direct</th><td>4,221</td><td>4,616</td><td>-9%</td><td>-9%</td></tr>
+                  <tr><th scope="row">NIKE Digital</th><td colspan="2">매출액 미기재</td><td>-13%</td><td>—</td></tr>
+                  <tr><th scope="row">NIKE-owned stores</th><td colspan="2">매출액 미기재</td><td>-4%</td><td>—</td></tr>
+                  <tr><th scope="row">Footwear</th><td>6,738</td><td>7,659</td><td>-12%</td><td>—</td></tr>
+                  <tr><th scope="row">Apparel</th><td>3,561</td><td>3,906</td><td>-9%</td><td>—</td></tr>
+                  <tr><th scope="row">Equipment</th><td>514</td><td>550</td><td>-7%</td><td>-6%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-wrap" data-mid="m66">
+              <table data-mid="m67">
+                <caption>브랜드·카테고리별 매출 및 성장률</caption>
+                <thead><tr><th scope="col">브랜드 / 카테고리</th><th scope="col">FY27 Q2 매출</th><th scope="col">보고 기준 YoY</th><th scope="col">환율중립 YoY</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">NIKE Sportswear</th><td>5,444</td><td>-16%</td><td>—</td></tr>
+                  <tr><th scope="row">Performance Sports</th><td>3,696</td><td>-1%</td><td>0%</td></tr>
+                  <tr><th scope="row">Jordan Brand</th><td>1,673</td><td>-13%</td><td>—</td></tr>
+                  <tr><th scope="row">Converse</th><td>218</td><td>-27%</td><td>-28%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout" data-mid="m68">
+              <p data-mid="m69"><span class="tag view">당사 판단</span> NIKE Brand Footwear 감소(-12%)가 Apparel(-9%)보다 컸다. Performance Sports의 환율중립 보합은 상대적 방어 신호지만, 전체 오더 회복의 증거로 확대 해석하지 않는다.</p>
+              <p data-mid="m70"><span class="tag mgmt">경영진 설명</span> 러닝 레이싱 제품 솔루션 확대 등 혁신의 초기 sell-through가 제시됐다. 구체적 러닝 레이싱 계획은 준비 발언 기준이다.</p>
+            </div>
+          </section>
+
+          <section class="section" id="regions" aria-labelledby="regions-title" data-mid="m71">
+            <h2 class="section-title" id="regions-title" data-mid="m72"><span class="section-number">04</span>지역별 실적</h2>
+            <p class="subtle" data-mid="m73"><span class="tag fact">공시 사실</span> 지역 매출은 NIKE Brand 기준이며 NIKE, Inc. 총매출과 기준이 다릅니다.</p>
+
+            <div class="chart-card" data-mid="m74">
+              <h3 data-mid="m75">지역·제품·채널 성장률 시각화</h3>
+              <p class="subtle" data-mid="m76">보고 기준 YoY 성장률. 막대가 길수록 감소폭이 큽니다. 환율중립 수치는 아래 표에서 별도로 확인하십시오.</p>
+              <div class="chart-scroll" data-mid="m77">
+                <svg class="chart" viewBox="0 0 760 350" role="img" aria-labelledby="growth-chart-title growth-chart-desc" data-mid="m78">
+                  <title id="growth-chart-title">지역, 제품, 채널의 보고 기준 매출 성장률</title>
+                  <desc id="growth-chart-desc">성장률이 제공된 항목 가운데 Greater China -29%, Converse -27%, NIKE Sportswear -16%, EMEA -12%, Footwear와 Wholesale -12%, NIKE Brand -11%, NIKE Direct -9%, APLA -3%, Performance Sports -1% 순이다.</desc>
+                  <line class="axis" x1="250" y1="24" x2="250" y2="326"></line>
+                  <line class="grid" x1="370" y1="24" x2="370" y2="326"></line>
+                  <line class="grid" x1="490" y1="24" x2="490" y2="326"></line>
+                  <line class="grid" x1="610" y1="24" x2="610" y2="326"></line>
+                  <text x="248" y="17">0%</text><text x="360" y="17">-10%</text><text x="480" y="17">-20%</text><text x="600" y="17">-30%</text>
+                  <text x="8" y="48" class="label">Greater China</text><rect class="bar-neg" x="250" y="32" width="348" height="21" rx="4"></rect><text x="608" y="48">-29%</text>
+                  <text x="8" y="80" class="label">Converse</text><rect class="bar-neg" x="250" y="64" width="324" height="21" rx="4"></rect><text x="584" y="80">-27%</text>
+                  <text x="8" y="112" class="label">NIKE Sportswear</text><rect class="bar-neg" x="250" y="96" width="192" height="21" rx="4"></rect><text x="452" y="112">-16%</text>
+                  <text x="8" y="144" class="label">EMEA</text><rect class="bar-neg" x="250" y="128" width="144" height="21" rx="4"></rect><text x="404" y="144">-12%</text>
+                  <text x="8" y="176" class="label">Footwear / Wholesale</text><rect class="bar-neg" x="250" y="160" width="144" height="21" rx="4"></rect><text x="404" y="176">-12%</text>
+                  <text x="8" y="208" class="label">NIKE Brand</text><rect class="bar-neg" x="250" y="192" width="132" height="21" rx="4"></rect><text x="392" y="208">-11%</text>
+                  <text x="8" y="240" class="label">NIKE Direct</text><rect class="bar-neg" x="250" y="224" width="108" height="21" rx="4"></rect><text x="368" y="240">-9%</text>
+                  <text x="8" y="272" class="label">APLA</text><rect class="bar-neg" x="250" y="256" width="36" height="21" rx="4"></rect><text x="296" y="272">-3%</text>
+                  <text x="8" y="304" class="label">Performance Sports</text><rect class="bar-neg" x="250" y="288" width="12" height="21" rx="4"></rect><text x="272" y="304">-1%</text>
+                  <text x="8" y="336">참고: Performance Sports 환율중립 0%</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="table-wrap" data-mid="m79">
+              <table data-mid="m80">
+                <caption>NIKE Brand 지역 매출</caption>
+                <thead><tr><th scope="col">지역</th><th scope="col">FY27 Q2</th><th scope="col">FY26 Q2</th><th scope="col">보고 기준 YoY</th><th scope="col">환율중립 YoY</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">North America</th><td>5,210</td><td>5,633</td><td>-8%</td><td>-8%</td></tr>
+                  <tr><th scope="row">EMEA</th><td>2,975</td><td>3,392</td><td>-12%</td><td>-11%</td></tr>
+                  <tr><th scope="row">Greater China</th><td>1,014</td><td>1,423</td><td>-29%</td><td>-32%</td></tr>
+                  <tr><th scope="row">APLA</th><td>1,614</td><td>1,667</td><td>-3%</td><td>-3%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-wrap" data-mid="m81">
+              <table data-mid="m82">
+                <caption>Greater China 채널 참고</caption>
+                <thead><tr><th scope="col">채널</th><th scope="col">FY27 Q2 매출</th><th scope="col">보고 기준 YoY</th><th scope="col">환율중립 YoY</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Wholesale</th><td>466</td><td>-39%</td><td>-42%</td></tr>
+                  <tr><th scope="row">Direct</th><td>548</td><td>-16%</td><td>-21%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p data-mid="m83"><span class="tag mgmt">경영진 설명</span> 북미 출하 지연이 FY27 하반기에도 이어질 것으로 예상하며, Greater China 마켓플레이스 리셋은 회계연도 잔여 기간에도 지속될 것으로 설명했다.</p>
+          </section>
+
+          <section class="section" id="profitability" aria-labelledby="profitability-title" data-mid="m84">
+            <h2 class="section-title" id="profitability-title" data-mid="m85"><span class="section-number">05</span>수익성·비용</h2>
+            <div class="two-col" data-mid="m86">
+              <div class="panel" data-mid="m87">
+                <h3 data-mid="m88">긍정 요인 <span class="tag fact">공시 사실</span></h3>
+                <ul class="bullets" data-mid="m89">
+                  <li data-mid="m90">Gross Margin 40.8%, 전년 대비 +20bp.</li>
+                  <li data-mid="m91">제품원가 하락, FX, 공급망 절감이 개선 요인으로 언급됐다.</li>
+                  <li data-mid="m92">Demand creation expense -10%, Operating overhead -9%.</li>
+                </ul>
+              </div>
+              <div class="panel" data-mid="m93">
+                <h3 data-mid="m94">부담 요인 <span class="tag fact">공시 사실</span></h3>
+                <ul class="bullets" data-mid="m95">
+                  <li data-mid="m96">높은 할인은 Gross Margin 개선을 일부 상쇄했다.</li>
+                  <li data-mid="m97">매출 감소에 따른 고정비 레버리지 부담.</li>
+                  <li data-mid="m98">SG&amp;A 비중 +90bp, 영업이익률 -70bp.</li>
+                  <li data-mid="m99">실효세율 31.5%로 전년보다 10.8%p 상승.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout warning" data-mid="m100">
+              <p data-mid="m101"><span class="tag caveat">유의·불확실</span> Q2부터 회사는 EBIT 대신 GAAP Operating income 및 Operating margin을 보고하기 시작했다. 두 지표는 Other (income) expense, net을 처리하는 방식이 다르므로 동일시하지 않는다.</p>
+            </div>
+          </section>
+
+          <section class="section" id="balance" aria-labelledby="balance-title" data-mid="m102">
+            <h2 class="section-title" id="balance-title" data-mid="m103"><span class="section-number">06</span>재고·현금·자본</h2>
+            <div class="table-wrap" data-mid="m104">
+              <table data-mid="m105">
+                <caption>재고·현금성 자산·부채 비교</caption>
+                <thead><tr><th scope="col">항목</th><th scope="col">FY27 Q2</th><th scope="col">FY26 Q2</th><th scope="col">YoY</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">재고</th><td>7,473</td><td>7,726</td><td>-3%</td></tr>
+                  <tr><th scope="row">현금 및 현금성자산</th><td>5,623</td><td>6,974</td><td>-19%</td></tr>
+                  <tr><th scope="row">단기투자</th><td>1,465</td><td>1,371</td><td>+7%</td></tr>
+                  <tr><th scope="row">현금 및 단기투자 합계</th><td>7,088</td><td>8,345</td><td>약 $1.3B 감소</td></tr>
+                  <tr><th scope="row">총부채</th><td>6,863</td><td>—</td><td>비교값 미기재</td></tr>
+                  <tr><th scope="row">Gross leverage</th><td>1.9x</td><td>—</td><td>비GAAP 지표</td></tr>
+                  <tr><th scope="row">Q2 배당</th><td>약 617</td><td>—</td><td>—</td></tr>
+                  <tr><th scope="row">선언 배당 / 주</th><td>$0.410</td><td>—</td><td>—</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ul class="bullets" data-mid="m106">
+              <li data-mid="m107"><span class="tag fact">공시 사실</span> 재고 감소폭(-3%)은 매출 감소(-11%)보다 작았다. 재고 감소만으로 정상화 완료나 향후 발주 증가를 단정할 수 없다.</li>
+              <li data-mid="m108"><span class="tag mgmt">경영진 설명</span> 제품 믹스 변화가 재고 감소의 주된 요인이며 단위 증가가 일부 상쇄했다고 설명했다.</li>
+              <li data-mid="m109"><span class="tag mgmt">경영진 설명</span> 배당, 차입금 상환, CAPEX가 영업에서 창출된 현금을 초과했다. 11월 부채 $1B 상환 후 CFO 준비발언은 순현금 포지션·gross leverage 약 2배를 언급했고 재무표 gross leverage는 1.9x다.</li>
+              <li data-mid="m110"><span class="tag mgmt">경영진 설명</span> FY27 배당을 통한 주주환원은 약 $2.4B로 기대된다.</li>
+            </ul>
+            <p class="footnote" data-mid="m111"><span class="tag caveat">유의·불확실</span> 영업리스부채 포함 gross leverage는 비GAAP 지표다. CAPEX 절대액과 영업현금흐름 절대액은 제공자료에서 확인되지 않는다.</p>
+          </section>
+
+          <section class="section" id="management" aria-labelledby="management-title" data-mid="m112">
+            <h2 class="section-title" id="management-title" data-mid="m113"><span class="section-number">07</span>경영진 발언</h2>
+            <div class="panel" data-mid="m114">
+              <h3 data-mid="m115">CEO · Full Stride Ahead</h3>
+              <ul class="bullets" data-mid="m116">
+                <li data-mid="m117"><span class="tag mgmt">경영진 설명</span> Running, Training, Global Football, Basketball, Outdoor의 5개 우선 스포츠와 Sportswear, 23개 우선 국가에 집중.</li>
+                <li data-mid="m118">FY28~FY31 매출 성장의 약 90%를 23개국이 견인할 것으로 기대.</li>
+                <li data-mid="m119">소비자 수요의 질, 할인 축소, full-price 판매 회복, Sportswear·Jordan·중국 재정비에는 추가 조치·투자·시간이 필요하다고 설명.</li>
+                <li data-mid="m120">러닝 레이싱 라인업을 1개에서 4개 솔루션으로 확대할 계획이라고 밝혔다(준비 발언 기준).</li>
+                <li data-mid="m121">인도 Vegam Run: 제품 확정까지 55일, 컨셉에서 출시까지 약 5개월, 첫 3일 sell-through 75%; FY27 약 250만 켤레 생산계획이라고 발언.</li>
+              </ul>
+              <div class="callout warning" data-mid="m122">
+                <p data-mid="m123"><span class="tag caveat">유의·불확실</span> Vegam Run의 약 250만 켤레는 Nike 제품 계획이며 OEM 업체의 확정 주문량과 동일하지 않다.</p>
+              </div>
+            </div>
+            <div class="panel" style="margin-top:12px" data-mid="m124">
+              <h3 data-mid="m125">CFO · 회복 경로와 장기 목표</h3>
+              <ul class="bullets" data-mid="m126">
+                <li data-mid="m127"><span class="tag mgmt">경영진 설명</span> Q2 실적은 회사 기대에 부합하며 FY27을 5개년 계획의 재무 기준선으로 설정.</li>
+                <li data-mid="m128">Investor Day 장기 목표 FY31까지 추가 매출 약 $5B(Performance $4B, Sportswear $1B), 영업이익률 12~14%, 조정 EPS $3.00~$3.50.</li>
+                <li data-mid="m129">회복은 비선형적이며 시간이 걸릴 것이라고 설명.</li>
+              </ul>
+            </div>
+            <p class="footnote" data-mid="m130"><span class="tag caveat">유의·불확실</span> 첨부 transcript는 공식 녹취록이 아닌 prepared remarks이며 Q&amp;A 질의 및 답변은 포함하지 않는다. 주요 Q&amp;A 분석은 불가하다.</p>
+          </section>
+
+          <section class="section" id="guidance" aria-labelledby="guidance-title" data-mid="m131">
+            <h2 class="section-title" id="guidance-title" data-mid="m132"><span class="section-number">08</span>FY27 전망</h2>
+            <p data-mid="m133"><span class="tag mgmt">경영진 설명</span> 회사는 FY27 guidance를 재확인했다.</p>
+            <div class="table-wrap" data-mid="m134">
+              <table data-mid="m135">
+                <caption>FY27 가이던스 요약</caption>
+                <thead><tr><th scope="col">항목</th><th scope="col">전망</th><th scope="col">주요 조건·범위</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">매출</th><td>높은 한 자릿수 감소</td><td>FY27 guidance 재확인</td></tr>
+                  <tr><th scope="row">GAAP Operating income</th><td>매출보다 빠르게 감소</td><td>—</td></tr>
+                  <tr><th scope="row">조정 영업이익률</th><td>약 6%</td><td>Pace 관련 구조조정·퇴직 비용 제외</td></tr>
+                  <tr><th scope="row">실효세율</th><td>중간 20%대</td><td>—</td></tr>
+                  <tr><th scope="row">Adjusted diluted EPS</th><td>$1.15~$1.35</td><td>FY27 Pace 관련 비용 약 $0.15 제외</td></tr>
+                  <tr><th scope="row">배당 주주환원</th><td>약 $2.4B</td><td>—</td></tr>
+                  <tr><th scope="row">SG&amp;A</th><td>전년 대비 감소 지속 기대</td><td>—</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ul class="bullets" data-mid="m136">
+              <li data-mid="m137"><span class="tag mgmt">경영진 설명</span> 북미 관세의 FY말 추가 압력이 guidance에 포함돼 있다.</li>
+              <li data-mid="m138">매출 감소에 따른 고정비 레버리지와 높은 투입 원가가 수익성 부담이며, 공급 감축은 FY27 잔여 기간 및 FY28 초 reported revenues를 압박할 것으로 예상한다.</li>
+              <li data-mid="m139"><span class="tag caveat">유의·불확실</span> 다음 분기별 정량 매출 및 Gross Margin guidance는 제공자료에서 별도 제시되지 않았다.</li>
+            </ul>
+            <div class="callout" data-mid="m140">
+              <h3 style="margin-top:0" data-mid="m141">Pace 비용 절감 계획</h3>
+              <p data-mid="m142"><span class="tag mgmt">경영진 설명</span> FY31까지 연환산 약 $2.5B 절감 기대. 효과는 FY27부터 시작해 FY29~FY30에 가속될 것으로 예상한다. 실행 세전 비용은 약 $1.3B이며 FY26에 $0.3B를 인식했고 FY27 세버런스 관련 약 $0.3B가 예상된다.</p>
+              <p data-mid="m143"><span class="tag caveat">유의·불확실</span> 절감 예상은 향후 재투자 전 금액이며 실제 절감·비용은 변동 가능하다.</p>
+            </div>
+          </section>
+
+          <section class="section" id="oem" aria-labelledby="oem-title" data-mid="m144">
+            <h2 class="section-title" id="oem-title" data-mid="m145"><span class="section-number">09</span>OEM 관점 시사점</h2>
+            <p class="lead" data-mid="m146"><span class="tag view">당사 분석</span> 아래 평가는 Nike 공시나 공식 공급업체 가이던스가 아니라 TKG의 경영기획·신발 OEM 관점 판단이다.</p>
+            <div class="table-wrap" data-mid="m147">
+              <table data-mid="m148">
+                <caption>신발 OEM 운영 관점 판단</caption>
+                <thead><tr><th scope="col">항목</th><th scope="col">판단</th><th scope="col">근거 / 한계</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Nike 수요 방향</th><td class="negative">부정 / 회복 지연</td><td>매출·카테고리 감소, 공급 감축 지속 예상</td></tr>
+                  <tr><th scope="row">Footwear 오더</th><td>단기 보수적·선별 가능성</td><td>공식 공급업체별 발주수치 없음</td></tr>
+                  <tr><th scope="row">FOB / 원가 절감 압박</th><td>압박 가능성</td><td>생산성·비용 규율 강조. 구체적 FOB 인하율 미공개</td></tr>
+                  <tr><th scope="row">공장 가동률</th><td>영향 산정 불가</td><td>고객별 실제 영향 및 공장별 데이터 미공개. 시장·상품별 변동성 위험</td></tr>
+                  <tr><th scope="row">재고조정 지속 가능성</th><td>높음</td><td>재고 감소폭이 매출 감소폭보다 완만하고 공급 감축 지속 언급</td></tr>
+                  <tr><th scope="row">신규 CAPEX</th><td>중립~보수 운영 권고</td><td>Nike OEM 대상 CAPEX 지침 미공개</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 data-mid="m149">권고 대응</h3>
+            <ol class="bullets" data-mid="m150">
+              <li data-mid="m151">고객 forecast와 취소·이연 물량을 주간 추적하고 라인·인력 유연성 시나리오를 운용한다.</li>
+              <li data-mid="m152">중국 Wholesale·Direct와 North America 배송 지연을 분리해 모니터링한다.</li>
+              <li data-mid="m153">Running·Performance 신제품 수요는 고객 확정 발주와 출시 sell-through를 확인한 뒤 생산을 확대한다.</li>
+              <li data-mid="m154">원가·수율·불량·표준시간 개선 증빙을 준비하되, 미공개 FOB 삭감률은 가정하지 않는다.</li>
+            </ol>
+            <div class="callout warning" data-mid="m155">
+              <p data-mid="m156"><span class="tag caveat">유의·불확실</span> 공개된 Nike 실적·계획만으로 TKG 또는 타 OEM의 확정 오더, 공장 가동률, CAPEX, FOB를 산출할 수 없다.</p>
+            </div>
+          </section>
+
+          <section class="section" id="risks" aria-labelledby="risks-title" data-mid="m157">
+            <h2 class="section-title" id="risks-title" data-mid="m158"><span class="section-number">10</span>Risk·Opportunity 및 다음 분기 확인</h2>
+            <div class="signal-list" data-mid="m159">
+              <div class="signal risk" data-mid="m160">
+                <strong>Risk</strong>
+                중국 매출 -29% / -32% 환율중립, 중국 Wholesale -39%; Sportswear -16%·Jordan -13%; 공급 감축이 FY28 초까지 매출 압력; 할인·관세·고정비 레버리지 부담; 북미 출하 지연.
+              </div>
+              <div class="signal opportunity" data-mid="m161">
+                <strong>Opportunity</strong>
+                Performance Sports 환율중립 보합; 우선 국가·스포츠에 자원 집중; 러닝·농구 혁신; 현지화와 빠른 제품 개발 사례.
+              </div>
+            </div>
+            <h3 data-mid="m162">다음 분기 KPI</h3>
+            <ul class="bullets" data-mid="m163">
+              <li data-mid="m164">NIKE Brand Footwear 감소 속도 둔화 여부</li>
+              <li data-mid="m165">Wholesale 및 Direct·Digital 흐름</li>
+              <li data-mid="m166">Greater China 채널별 감소폭</li>
+              <li data-mid="m167">Gross Margin과 할인 강도</li>
+              <li data-mid="m168">재고의 매출 대비 변화</li>
+              <li data-mid="m169">FY27 guidance 변경 여부</li>
+            </ul>
+          </section>
+
+          <section class="section" id="six-months" aria-labelledby="six-months-title" data-mid="m170">
+            <h2 class="section-title" id="six-months-title" data-mid="m171"><span class="section-number">11</span>6개월 누계 — FY27 상반기</h2>
+            <div class="callout warning" data-mid="m172">
+              <p data-mid="m173"><strong>분기 실적과 별도 구분:</strong> 아래 수치는 FY27 상반기 6개월 누계이며, FY27 Q2 단일 분기 수치가 아니다.</p>
+            </div>
+            <div class="table-wrap" data-mid="m174">
+              <table data-mid="m175">
+                <caption>FY27 상반기 누계 손익</caption>
+                <thead><tr><th scope="col">항목</th><th scope="col">FY27 6개월</th><th scope="col">FY26 6개월</th><th scope="col">YoY</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Revenue</th><td>22,236</td><td>24,147</td><td>-8%</td></tr>
+                  <tr><th scope="row">Gross Margin</th><td>41.8%</td><td>41.4%</td><td>+40bp</td></tr>
+                  <tr><th scope="row">SG&amp;A</th><td>7,589</td><td>8,055</td><td>-6%</td></tr>
+                  <tr><th scope="row">Operating income</th><td>1,708</td><td>1,933</td><td>-12%</td></tr>
+                  <tr><th scope="row">Net income</th><td>1,255</td><td>1,519</td><td>-17%</td></tr>
+                  <tr><th scope="row">Diluted EPS</th><td>$0.84</td><td>$1.03</td><td>—</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-wrap" data-mid="m176">
+              <table data-mid="m177">
+                <caption>FY27 상반기 브랜드·제품·채널 참고</caption>
+                <thead><tr><th scope="col">항목</th><th scope="col">FY27 6개월</th><th scope="col">YoY</th><th scope="col">환율중립 YoY</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">NIKE Brand</th><td>21,771</td><td>-7%</td><td>—</td></tr>
+                  <tr><th scope="row">Footwear</th><td>13,689</td><td>-9%</td><td>—</td></tr>
+                  <tr><th scope="row">Wholesale</th><td>13,396</td><td>-7%</td><td>-6%</td></tr>
+                  <tr><th scope="row">NIKE Direct</th><td>8,363</td><td>-8%</td><td>-9%</td></tr>
+                  <tr><th scope="row">Converse</th><td>481</td><td>-28%</td><td>—</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="section" id="validation" aria-labelledby="validation-title" data-mid="m178">
+            <h2 class="section-title" id="validation-title" data-mid="m179"><span class="section-number">12</span>수치 검증 메모</h2>
+            <ul class="bullets" data-mid="m180">
+              <li data-mid="m181">Financial schedules의 우선값을 press release 및 prepared remarks와 교차 확인했다.</li>
+              <li data-mid="m182">분기와 6개월 누계를 구분했다. 금액 단위는 USD million이며, 주당 금액은 별도 표시했다.</li>
+              <li data-mid="m183">Reported와 환율중립 성장률을 구분했다. 지역 매출은 NIKE Brand 기준이며, NIKE, Inc. 총매출은 Corporate 조정 등을 포함한다.</li>
+              <li data-mid="m184">분기 기준 확인값: Revenue 11,023, Operating income 820, Net income 543, diluted EPS 0.37, inventory 7,473.</li>
+              <li data-mid="m185">Earnings Release는 Gross Margin 개선 요인으로 북미의 낮은 관세를 포함한 낮은 제품원가, 공급망 절감, FX를 언급하고 Transcript는 tariffs를 순풍으로 표현한다. 원문 설명의 차이를 함께 표시했으며 하나의 원인으로 단정하지 않는다.</li>
+              <li data-mid="m186">Digital·owned store 개별 매출액은 제공되지 않아 성장률만 사용했다. Transcript는 Q&amp;A를 포함하지 않는다.</li>
+              <li data-mid="m187">CAPEX 절대액, 영업현금흐름 절대액, 공급업체별 주문·FOB·공장 가동률 수치는 첨부자료에서 확인할 수 없다.</li>
+            </ul>
+          </section>
+
+          <section class="section" id="sources" aria-labelledby="sources-title" data-mid="m188">
+            <h2 class="section-title" id="sources-title" data-mid="m189"><span class="section-number">13</span>출처</h2>
+            <ol class="source-list" data-mid="m190">
+              <li data-mid="m191"><span class="tag fact">공시</span> NIKE, Inc. Reports Fiscal 2027 Second Quarter Results, 2026.12.17. <a href="https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results">https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results</a></li>
+              <li data-mid="m192">Q2_FY27_Combined_Financial_Tables_FINAL.pdf (첨부자료): 손익, 재무상태, 지역·제품·채널·부문 매출, gross leverage.</li>
+              <li data-mid="m193">NIKE_Inc._Q2FY27_UNOFFICIAL_Transcript.pdf (첨부자료): 2026.12.17 prepared remarks, 비공식·Q&amp;A 제외.</li>
+              <li data-mid="m194">Nike-FY27-Q2-Earnings-infographic.pdf (첨부자료).</li>
+              <li data-mid="m195"><span class="tag caveat">추가 확인 필요</span> 공식 전체 Earnings Call transcript/Q&amp;A, FY27 Q2 Form 10-Q, 공급업체별 오더·CAPEX 정보는 본 분석 자료에 포함되지 않았다.</li>
+            </ol>
+          </section>
+        </main>
+      </div>
+    </div>
+    <footer class="closing" data-mid="m196">
+      <strong>보고서 관점:</strong> Nike 공개 실적·경영진 설명과 TKG OEM 관점 판단을 구분해 해석합니다.
+      개별 공급업체의 실제 발주·생산·원가 정보는 본 자료만으로 확인할 수 없습니다.
+    </footer>
+  </div>
+</body>
+</html>
